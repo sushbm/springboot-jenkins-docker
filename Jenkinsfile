@@ -3,7 +3,7 @@ pipeline {
 
   environment {
     // Docker repository names must be all lowercase
-    IMAGE = "priyankahotkar/jenkins-dockerize"
+    IMAGE = "docker"
     TAG = "latest"
   }
 
